@@ -179,4 +179,3 @@ Lastly, click `generate release notes` to generate the description on the releas
 
 ![Screenshot 2023-01-05 at 9 14 59](https://user-images.githubusercontent.com/82332/210673830-a6fad717-b70a-4357-a47a-6b83a47eb867.png)
 
-That's it
