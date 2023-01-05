@@ -1,4 +1,4 @@
-Suppose you want to use gitrivy v3.0.6, here is the sample GitHub Actions workflow:
+Suppose you want to use gitrivy [v3.0.6](https://github.com/yokawasa/gitrivy/releases/tag/v3.0.6), here is the sample GitHub Actions workflow:
 
 ```yaml
 name: Vulnerability Scan
